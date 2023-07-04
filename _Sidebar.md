@@ -12,6 +12,6 @@
 
 <hr>
 
-- [``機能 : [ 登録者入室時バンする ]](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/wiki/%E6%A9%9F%E8%83%BD-:-%5B-%E7%99%BB%E9%8C%B2%E8%80%85%E5%85%A5%E5%AE%A4%E6%99%82%E3%83%90%E3%83%B3%E3%81%99%E3%82%8B-%5D)
+- [機能 : [ 登録者入室時バンする ]](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/wiki/%E6%A9%9F%E8%83%BD-:-%5B-%E7%99%BB%E9%8C%B2%E8%80%85%E5%85%A5%E5%AE%A4%E6%99%82%E3%83%90%E3%83%B3%E3%81%99%E3%82%8B-%5D)
   - [登録ファイルのpathについて](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/wiki/%E6%A9%9F%E8%83%BD-:-%5B-%E7%99%BB%E9%8C%B2%E8%80%85%E5%85%A5%E5%AE%A4%E6%99%82%E3%83%90%E3%83%B3%E3%81%99%E3%82%8B-%5D#%E7%99%BB%E9%8C%B2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AEpath%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   - [登録の仕方について](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/wiki/%E6%A9%9F%E8%83%BD-:-%5B-%E7%99%BB%E9%8C%B2%E8%80%85%E5%85%A5%E5%AE%A4%E6%99%82%E3%83%90%E3%83%B3%E3%81%99%E3%82%8B-%5D#%E7%99%BB%E9%8C%B2%E3%81%AE%E4%BB%95%E6%96%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
