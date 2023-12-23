@@ -9,11 +9,13 @@
 | 更新日時 | SSPVersion | メモ |
 | :-- | :-- | :-- |
 | 2023/3/9 | 1.0.0.0 | [2.1版のリリースコード](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/tree/1.0.0.0)<br>[6版のリリースコード](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/tree/128cbb4d438bf29abbab3bf7ed6dbb4049dccd2a) |
-|  | 2.0.0.0 |
+| 2023/9/1 | 2.0.0.0 | [リリースコード](https://github.com/Kurato-Tsukishiro/SuperSimplePlus_Deputata/tree/2.0.0.0)<br>( releaseページのソースコードと同様 ) |
 
 ## AmongUsバージョン対応表
 | AmongUsバージョン | 対応SSPVersion |
 | :-- | :-- |
+| v2023.11.28 | 1.0.0.0<br>2.0.0.0 |
+| v2023.10.24 | 1.0.0.0<br>2.0.0.0 |
 | v2023.7.12 | 1.0.0.0<br>2.0.0.0 |
 | v2023.7.11 | 1.0.0.0<br>2.0.0.0 |
 | v2023.6.27 | 1.0.0.0 |
